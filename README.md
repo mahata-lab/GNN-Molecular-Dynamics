@@ -4,7 +4,7 @@
 
 AlloyMD is a PyTorch-based Graph Neural Network (GNN) framework designed to predict the future positions of atoms in molecular dynamics (MD) simulations. By learning from historical simulation data (LAMMPS dumps), the model predicts atomic trajectories over variable time horizons, (Δt), using a custom attention-based message-passing architecture.
 
-Additional info regarding the code, architecture, and results can be found in this Arxiv Paper: https://arxiv.org/abs/2512.21822
+Additional info regarding the code, architecture, and results can be found in our Arxiv pre-print, "Toward Generalizable Surrogate Models for Molecular Dynamics via Graph Neural Networks": https://arxiv.org/abs/2512.21822
 
 
 
@@ -100,5 +100,6 @@ python "GNN Inference.py"
 
 
 The script prints the actual future positions, the shape of the tensors, and the predicted positions, followed by the Mean Squared Error (MSE) loss. If
+
 
 
